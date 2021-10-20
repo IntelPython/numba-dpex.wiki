@@ -1,4 +1,4 @@
-# Docs
+## Docs
 
 [Searching issues and pull requests](https://docs.github.com/en/search-github/searching-on-github/searching-issues-and-pull-requests)
 
