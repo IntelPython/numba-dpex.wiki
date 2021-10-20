@@ -1,3 +1,7 @@
+# Docs
+
+[Searching issues and pull requests](https://docs.github.com/en/search-github/searching-on-github/searching-issues-and-pull-requests)
+
 ## Links
 
 ### [Updates for last 2 weeks](https://github.com/IntelPython/numba-dppy/issues?q=updated%3A%3E2021-09-26+)
