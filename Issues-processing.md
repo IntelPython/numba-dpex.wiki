@@ -4,7 +4,7 @@
 
 ## Links
 
-### [Feature Freeze](https://github.com/IntelPython/numba-dppy/issues?q=is%3Aopen+milestone%3A0.17+-label%3Abug+)
+### [Feature Freeze](https://github.com/IntelPython/numba-dppy/issues?q=-label%3Abug+milestone%3A0.17+)
 Features (not bugs) assigned for the next release. 
 
 ### [Updates for last 2 weeks](https://github.com/IntelPython/numba-dppy/issues?q=updated%3A%3E2021-09-26+)
