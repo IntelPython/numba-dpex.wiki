@@ -16,3 +16,6 @@
   - [ ] Unit tests updated and cover the feature
   - [ ] [optional] Examples updated
   - [ ] [optional] Documentation update
+- [ ] CI
+  - [ ] Public CI passed
+  - [ ] [optional] Internal CI passed
