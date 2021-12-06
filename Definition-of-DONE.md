@@ -10,6 +10,7 @@
   - [ ] Assigned
   - [ ] Labeled
     - [ ] enhancement, bug, feature-change, ignore-for-release-notes
+    - [ ] [optional] subcomponent (i.e. tests, build, infrastructure, ...)
     - [ ] [optional] integration (i.e. dpctl, dpnp, numba, llvm-spirv, ...)
   - [ ] Targeted to Milestone
   - [ ] [optional] Link to the issue fixed
