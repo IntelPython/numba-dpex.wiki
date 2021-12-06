@@ -14,6 +14,7 @@
   - [ ] Targeted to Milestone
   - [ ] [optional] Link to the issue fixed
 - [ ] Code
+  - [ ] Completed and cleaned
   - [ ] Changelog updated
   - [ ] Unit tests updated and cover the feature
   - [ ] [optional] Examples updated
