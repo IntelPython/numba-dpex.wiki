@@ -3,7 +3,7 @@
 - [ ] Tile
   - [ ] Ready to be used in Release Notes
 - [ ] Description
-  - [ ] What problem it fixes?
+  - [ ] What problem does it fix?
   - [ ] What does it implement?
   - [ ] How does it implement?
 - [ ] Triaged
