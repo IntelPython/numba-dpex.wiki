@@ -6,8 +6,13 @@
   - [ ] What problem it fixes?
   - [ ] What does it implement?
   - [ ] How does it implement?
-- [ ] Changelog updated
-- [ ] Unit tests updated and cover the feature
-- [ ] [optional] Examples updated
-- [ ] [optional] Documentation update
-- [ ] [optional] Link to the issue fixed
+- [ ] Triaged
+  - [ ] Assigned
+  - [ ] Labeled
+  - [ ] Targeted to Milestone
+  - [ ] [optional] Link to the issue fixed
+- [ ] Sources
+  - [ ] Changelog updated
+  - [ ] Unit tests updated and cover the feature
+  - [ ] [optional] Examples updated
+  - [ ] [optional] Documentation update
