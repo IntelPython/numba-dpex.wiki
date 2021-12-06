@@ -9,6 +9,8 @@
 - [ ] Triaged
   - [ ] Assigned
   - [ ] Labeled
+    - [ ] enhancement, bug, feature-change, ignore-for-release-notes
+    - [ ] [optional] integration (i.e. dpctl, dpnp, numba, llvm-spirv, ...)
   - [ ] Targeted to Milestone
   - [ ] [optional] Link to the issue fixed
 - [ ] Sources
