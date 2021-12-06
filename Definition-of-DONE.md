@@ -25,6 +25,8 @@
 - [ ] Reviewed
   - [ ] By code owner
 - [ ] Merged to main branch
+- [ ] Stakeholders notified
+  - [ ] dpbench
 
 # Links
 - https://www.productplan.com/learn/agile-definition-of-done/
