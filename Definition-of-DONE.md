@@ -23,6 +23,7 @@
   - [ ] [optional] Internal CI passed
 - [ ] Reviewed
   - [ ] By code owner
+- [ ] Merged to main branch
 
 # Links
 - https://www.productplan.com/learn/agile-definition-of-done/
