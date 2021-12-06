@@ -23,3 +23,9 @@
   - [ ] [optional] Internal CI passed
 - [ ] Reviewed
   - [ ] By code owner
+
+# Links
+- https://www.productplan.com/learn/agile-definition-of-done/
+- https://github.com/search?p=2&q=definition+of+done&type=Wikis
+  - https://github.com/SAP/fundamental/wiki/Definition-of-Done-&-Guidelines
+  - https://github.com/dwyl/definition-of-done
