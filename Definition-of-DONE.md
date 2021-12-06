@@ -13,7 +13,7 @@
     - [ ] [optional] integration (i.e. dpctl, dpnp, numba, llvm-spirv, ...)
   - [ ] Targeted to Milestone
   - [ ] [optional] Link to the issue fixed
-- [ ] Sources
+- [ ] Code
   - [ ] Changelog updated
   - [ ] Unit tests updated and cover the feature
   - [ ] [optional] Examples updated
